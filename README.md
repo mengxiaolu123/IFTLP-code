@@ -7,9 +7,9 @@ Decision Systems".
 pip install -r requirements.txt
 ```
 ## Code
-'''bash
+```bash
 python main.py
-'''
+```
 Output the results of Table 2 in our paper.
 ## Data
 We provide the following datasets used in our experiments.
